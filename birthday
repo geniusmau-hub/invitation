@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>돌잔치 초대장</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Apple SD Gothic Neo', sans-serif;
+    background: #f9f9f9;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #666;
+    font-weight: normal;
+}
+
+.info {
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #ff8fa3;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>정우의 첫 번째 생일</h1>
+        <h2>돌잔치에 초대합니다</h2>
+
+        <div class="info">
+            소중한 아이가 건강하게<br>
+            첫 생일을 맞이했습니다.<br><br>
+
+            바쁘시겠지만 함께 자리해 주시면<br>
+            큰 기쁨이 되겠습니다.
+        </div>
+
+        <div class="info">
+            📅 2026년 4월 19일 (일) 오후 12시 30분<br>
+            📍 장소: 농심 호텔<br>
+        </div>
+
+        <a class="button" href="https://map.naver.com">오시는 길</a>
+
+        <div class="footer">
+            엄마 아빠 드림
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
